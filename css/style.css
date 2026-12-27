@@ -336,6 +336,9 @@ a:hover {
   object-position: center;
   background: var(--rs-space-900);
 }
+.rs-people-photo-top {
+  object-position: center top;
+}
 .rs-people-body {
   padding: 8px 6px 10px;
   text-align: center;
